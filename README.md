@@ -26,10 +26,8 @@ I'm aver, a full stack dev building local Windows tools and web apps.
 ## Stats
 
 <p align="center">
-  <a href="https://github.com/AverWasTaken">
-    <img height="180" src="./profile/stats.svg" alt="aver's GitHub stats">
-    <img height="180" src="./profile/top-langs.svg" alt="Most used languages">
-  </a>
+  <a href="https://github.com/AverWasTaken"><img height="180" src="./profile/stats.svg" alt="aver's GitHub stats"></a>
+  <a href="https://github.com/AverWasTaken"><img height="180" src="./profile/top-langs.svg" alt="Most used languages"></a>
 </p>
 
 <div align="center">
